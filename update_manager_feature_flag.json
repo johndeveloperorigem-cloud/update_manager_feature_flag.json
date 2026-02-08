@@ -25,7 +25,7 @@
   },
   "download_size_without_confirm": 102400,
   "is_enabled_recovery": true,
-  "download_speed_limit": 13107200,
+  "download_speed_limit": 209715200,
   "is_enabled_check_resources": true,
   "download_timeout": 1200000,
   "connection_timeout": 15000,
